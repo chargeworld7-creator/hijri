@@ -1,11 +1,11 @@
 {
     "apps":  {
                  "com.chargeworld.hijrialarm":  {
-                                                    "latestVersionCode":  2,
-                                                    "latestVersionName":  "2.0",
-                                                    "apkUrl":  "https://github.com/chargeworld7-creator/hijri/releases/download/hijrialarm-v2.0/HijriAlarm-v2.0.apk",
-                                                    "sha256":  "78676f1392254666d21461d88672202a947784f6ef94e5442fd8807e20fb0651",
-                                                    "notes":  "• Added click-to-view English \u0026 Lunar calendar\n• Added 12-hour automatic background Hijri sync\n• Upgraded alarm reliability (setAlarmClock + foreground service + audio fix)\n• Added built-in GitHub Releases app updater",
+                                                    "latestVersionCode":  3,
+                                                    "latestVersionName":  "2.1",
+                                                    "apkUrl":  "https://github.com/chargeworld7-creator/hijri/releases/download/hijrialarm-v2.1/HijriAlarm-v2.1.apk",
+                                                    "sha256":  "88bff0a5effa39c43e767b1e40154257f9e18443c452d2dc531138aa4b501342",
+                                                    "notes":  "• Split alerts: days 12–14 now show Punam (Full Moon) \u0026 days 27–29 show Amaas (New Moon)\n• Added premium top-left Lunar Calendar button (English)\n• Full celestial UI overhaul with starfield backdrop, frosted glass cards, and next-alert countdown\n• Color-coded Punam (gold) \u0026 Amaas (red) calendar highlights",
                                                     "forceUpdate":  false
                                                 }
              }
