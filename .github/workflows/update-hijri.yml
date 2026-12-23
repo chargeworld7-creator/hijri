@@ -1,0 +1,41 @@
+name: Auto-Update Hijri Month Starts
+
+on:
+  schedule:
+    # Runs daily at 01:00 UTC (06:30 AM IST)
+    - cron: "0 1 * * *"
+  push:
+    paths:
+      - "chargeworld7-creator/overrides.json"
+      - "scripts/update_hijri.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-hijri:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate updated hijri.json
+        run: python scripts/update_hijri.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet chargeworld7-creator/hijri.json; then
+            echo "No changes to hijri.json"
+            exit 0
+          fi
+          git add chargeworld7-creator/hijri.json
+          git commit -m "Auto-update hijri.json ($(date -u +%Y-%m-%d))"
+          git push
