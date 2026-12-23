@@ -1,12 +1,12 @@
 {
-  "apps": {
-    "com.chargeworld.hijrialarm": {
-      "latestVersionCode": 2,
-      "latestVersionName": "2.0",
-      "apkUrl": "https://github.com/chargeworld7-creator/HijriAlarm/releases/download/v2.0/HijriAlarm-v2.0.apk",
-      "sha256": "",
-      "notes": "• Added click-to-view English & Lunar calendar\n• Added 12-hour automatic background Hijri sync\n• Upgraded alarm reliability (setAlarmClock + foreground service)\n• Added built-in GitHub Releases app updater",
-      "forceUpdate": false
-    }
-  }
+    "apps":  {
+                 "com.chargeworld.hijrialarm":  {
+                                                    "latestVersionCode":  2,
+                                                    "latestVersionName":  "2.0",
+                                                    "apkUrl":  "https://github.com/chargeworld7-creator/hijri/releases/download/hijrialarm-v2.0/HijriAlarm-v2.0.apk",
+                                                    "sha256":  "78676f1392254666d21461d88672202a947784f6ef94e5442fd8807e20fb0651",
+                                                    "notes":  "• Added click-to-view English \u0026 Lunar calendar\n• Added 12-hour automatic background Hijri sync\n• Upgraded alarm reliability (setAlarmClock + foreground service + audio fix)\n• Added built-in GitHub Releases app updater",
+                                                    "forceUpdate":  false
+                                                }
+             }
 }
